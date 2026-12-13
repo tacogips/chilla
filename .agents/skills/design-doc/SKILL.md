@@ -6,7 +6,7 @@ allowed-tools: Read, Write, Glob, Grep
 
 # Design Documentation Skill
 
-This skill provides guidelines for creating and organizing design documents in this project.
+Read the relevant design section and the affected interfaces. Update an existing section when it already owns the decision. Preserve unrelated edits. Record constraints, alternatives, the chosen behavior and observable acceptance criteria. Keep execution steps in implementation plans.
 
 ## When to Apply
 
@@ -148,29 +148,6 @@ Code may be included when it serves a clear design purpose:
 3. **Use comments to highlight key points** in code examples
 4. **Link to source files** instead of copying large code blocks
 5. **Maximum code block length**: aim for 10-20 lines; longer blocks should be split or summarized
-
-### Example: Good vs Verbose
-
-**Verbose (avoid):**
-```rust
-// Full implementation with all error handling, imports, etc.
-use std::sync::Arc;
-use tokio::sync::Mutex;
-// ... many imports
-// ... 50+ lines of code
-```
-
-**Concise (preferred):**
-```rust
-// Key pattern: dependency injection
-pub struct Service {
-    repo: Arc<dyn Repository>,
-}
-
-impl Service {
-    pub async fn process(&self, data: Input) -> Result<Output, Error> { /* ... */ }
-}
-```
 
 ## Quick Reference
 

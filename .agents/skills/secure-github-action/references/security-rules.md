@@ -266,7 +266,7 @@ jobs:
 
 Before finalizing any workflow, verify:
 
-- [ ] Every `uses:` has a full 40-char commit SHA with version comment
+- [ ] Remote repository actions and reusable workflows use full commit SHAs with version comments. Review local references and pin images by digest.
 - [ ] `permissions:` block exists (workflow-level or job-level)
 - [ ] No `${{ github.event.* }}` in any `run:` block (use `env:` instead)
 - [ ] `persist-credentials: false` on checkout where push is not needed

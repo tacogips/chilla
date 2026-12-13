@@ -1,6 +1,6 @@
 ---
 name: secure-github-action
-description: Use this skill when creating or modifying GitHub Actions workflow files (.github/workflows/*.yml). Ensures all actions are pinned by commit SHA, permissions are minimized, script injection is prevented, and other supply chain security best practices are applied.
+description: Create or review GitHub Actions workflows for immutable dependencies, minimal permissions and safe handling of untrusted inputs.
 allowed-tools: Bash, Read, Write, Edit, Grep, Glob
 argument-hint: [workflow description or file path]
 user-invocable: true
@@ -14,7 +14,7 @@ When creating or modifying a GitHub Actions workflow, follow ALL steps below. Re
 
 ### Step 1: Pin ALL action references to full commit SHAs
 
-For every `uses:` line, resolve the tag/branch to its full 40-character commit SHA.
+Pin remote repository actions and reusable workflows to verified full commit SHAs. Keep local relative references relative and review the checked-out code. Pin container images to immutable digests.
 
 **How to resolve SHAs:**
 
@@ -103,7 +103,7 @@ Dangerous contexts: `github.event.issue.title`, `.body`, `github.event.pull_requ
 ### Step 7: Validate before finalizing
 
 After generating the workflow, verify:
-1. Every `uses:` line has a full 40-char SHA (no `@v4`, `@main`, `@latest`)
+1. Each remote repository reference uses a verified full commit SHA and each container image uses a digest
 2. `permissions:` block exists at workflow or job level
 3. No `${{ github.event.* }}` appears directly in any `run:` block
 4. `persist-credentials: false` is set where push is not needed
