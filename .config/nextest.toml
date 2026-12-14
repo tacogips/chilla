@@ -1,0 +1,8 @@
+[profile.default]
+# Hung tests fail instead of blocking a run: slow after 60s, killed after 10 periods.
+slow-timeout = { period = "60s", terminate-after = 10 }
+
+# Use alongside other heavy sessions to limit RAM and swap:
+#   CARGO_BUILD_JOBS=4 cargo nextest run --profile low-mem -p <crate> --lib
+[profile.low-mem]
+test-threads = 4
