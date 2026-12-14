@@ -1,0 +1,27 @@
+# Opt-in Charon + Aeneas (Rust -> Lean 4) formal verification environment.
+# Run mise -E aeneas run formal:aeneas:setup to prepare the proof check.
+[tools."github:AeneasVerif/aeneas"]
+version = "nightly-2026.11.28-b434e6e"
+filter_bins = ["aeneas", "charon", "charon-driver"]
+
+[tools."github:AeneasVerif/aeneas".platforms]
+macos-arm64 = { asset_pattern = "aeneas-macos-aarch64.tar.gz" }
+linux-arm64 = { asset_pattern = "aeneas-linux-aarch64.tar.gz" }
+linux-x64 = { asset_pattern = "aeneas-linux-x86_64.tar.gz" }
+
+[tasks."aeneas:setup"]
+description = "Install the pinned nightly Rust toolchain and components required by the bundled Charon driver"
+run = "bash verification/aeneas/check.sh toolchain"
+
+[tasks."aeneas:home"]
+description = "Print the installed Aeneas bundle root directory (contains backends/lean)"
+run = 'mise where github:AeneasVerif/aeneas'
+
+[tasks."formal:aeneas:setup"]
+description = "Prepare the pinned Charon toolchain and Aeneas Lean backend"
+depends = ["aeneas:setup"]
+run = "bash verification/aeneas/check.sh setup"
+
+[tasks."formal:aeneas:smoke"]
+description = "Translate a Rust kernel and check its Lean proofs"
+run = "bash verification/aeneas/check.sh smoke"
