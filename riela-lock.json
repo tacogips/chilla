@@ -1,0 +1,31 @@
+{
+  "generatedBy" : "riela",
+  "lockfileVersion" : 1,
+  "packages" : {
+    "codex-design-and-implement-review-loop" : {
+      "addons" : [
+
+      ],
+      "checksum" : "8f2ec8fed5ec849a13e7cd9e7f04401f",
+      "checksumAlgorithm" : "md5",
+      "dependencies" : [
+
+      ],
+      "integrity" : {
+        "digest" : "19e052ecc6aa2710581cf57148273395940160f28a0d11c84465abbdf3b03cca",
+        "digestAlgorithm" : "sha256",
+        "signatures" : [
+
+        ]
+      },
+      "kind" : "workflow",
+      "name" : "codex-design-and-implement-review-loop",
+      "registry" : "default",
+      "source" : {
+        "kind" : "source",
+        "reference" : "/Users/taco/gits/tacogips/riela-packages/packages/codex-design-and-implement-review-loop"
+      },
+      "version" : "0.3.1"
+    }
+  }
+}
