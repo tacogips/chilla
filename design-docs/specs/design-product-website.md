@@ -124,3 +124,21 @@ Both product-page locales link directly to Chilla Viewer on the Mac App Store
 Japan storefront for Japanese and a region-neutral URL for English. Keep the
 existing DMG, Homebrew, and repository links available. State that the App Store
 version is free and supports Apple Silicon, consistent with the public listing.
+
+## Current Viewer Features and Icon Refresh
+
+The November 16 refresh keeps the existing bilingual layout and uses the approved
+November 15 graphite/ivory/teal viewer artwork. Copy should cover the current
+source behavior without claiming a particular release version: multi-file pair
+view with an initially folded list, active-pane file selection, left/right pane
+visibility keys, recursive filename/content search, custom keymaps, richer
+structured-file previews, pointer-centered zoom/panning, and GitHub PR/commit/
+compare review. Terminal examples belong to the Homebrew/direct CLI distribution;
+keep that distinction clear alongside the Mac App Store option.
+
+Use a versioned favicon URL on both product and privacy pages to invalidate
+browser favicon caches, and retain `/favicon.png` for compatibility. Derive the
+small icon from the approved artwork with reduced transparent margins. Preserve
+historical screenshots as actual captures rather than depicting them as captures
+of newly added behavior. Deployment remains the existing Cloudflare Worker and
+custom domains.

@@ -130,3 +130,36 @@ Both product-page locales include the verified Chilla Viewer listing (app ID
 `6810136995`) in the hero, installation guide, and footer. The Japanese page
 uses the Japan storefront; the English page lets Apple select the storefront.
 The existing DMG and Homebrew installation instructions remain available.
+
+## November 16 current-feature refresh
+
+Both locales now describe recursive filename/content search, custom keymaps,
+structured-file and sandboxed HTML previews, preview zoom/panning, GitHub PR/
+commit/compare review, and current multi-file pair behavior. Multi-file selection
+and pane visibility shortcuts are explicitly identified as development-build
+features; the existing comparison screenshot remains an authentic 0.4.0 capture.
+
+All four HTML routes reference `/favicon-viewer-v2.png`, a 64×64 PNG derived from
+the approved `doc/branding/chilla-icon.png`: trim transparent edges, resize to fit
+60×60, and center on a transparent 64×64 canvas. `/favicon.png` serves the same
+bytes for compatibility. SHA-256:
+`6e1c665b24c3981798536f3c83924dcb151f86f98285f727dc307ef63065b8f4`.
+The versioned URL refreshes browser favicon caches. Historical asset hashes
+above describe their original versions.
+
+Verification: `npm run check` passed through the deployment script. Chrome native
+Computer Use inspection covered the English desktop page and Japanese 390px
+comparison/keyboard layouts. Keycaps no longer shrink around long combinations;
+mobile shortcuts use one column. The live Japanese page and new tab icon were
+also inspected after a hard refresh. All four live HTML routes and both favicon
+URLs returned 200 and matched the production build byte-for-byte; `www` reached
+the canonical Japanese route.
+
+Cloudflare production version: `e4ef3a56-b6aa-4148-bbe6-31b863edb887`.
+
+The follow-up removes the decorative hero tagline from both languages at the
+user's request. Build validation passed; Cloudflare version
+`47191784-2178-4c7f-8ce3-95be49de6d6e`. A screenshot-guided full-page Runway
+redesign is recorded separately under
+`../design-docs/references/website-redesign-2026-11-16/`; generated mockups are
+design references rather than deployed page screenshots.

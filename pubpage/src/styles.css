@@ -429,6 +429,7 @@ kbd {
   font-weight: 650;
 }
 .shortcut kbd {
+  flex-shrink: 0;
   min-width: 46px;
   white-space: nowrap;
   font-size: 16px;
@@ -958,6 +959,9 @@ pre code {
   }
   .keyboard-board {
     transform: none;
+  }
+  .shortcuts {
+    grid-template-columns: 1fr;
   }
   .keyboard-foot {
     margin-top: 18px;

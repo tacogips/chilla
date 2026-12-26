@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-16",
+  "taskId": "b127b9b7-76f5-4d9e-ae4d-b53f60d0c06d",
+  "referenceUploadAssetId": "387e728e-d3b7-42a5-be71-8ae6f98080ed",
+  "model": "gpt-image-2.5-flare",
+  "brief": "redesign-brief.txt",
+  "referenceUrls": [
+    "https://chilla-viewer.com/ja/",
+    "https://chilla-viewer.com/screenshots/browse-fresh.jpg",
+    "https://chilla-viewer.com/apple-touch-icon.png"
+  ],
+  "artifacts": [
+    {
+      "path": "current-page-ja.png",
+      "width": 1232,
+      "height": 14920,
+      "sha256": "685400c3979cb7191f837a81d0c39d5291c43c384bc5facb6bf6eb36fd497fcd"
+    },
+    {
+      "path": "runway-page-concept.png",
+      "width": 1712,
+      "height": 2560,
+      "sha256": "d9268fe617f9f2df59ea01101a0d99c247a041393b8373c989dc401cf75994be"
+    }
+  ]
+}

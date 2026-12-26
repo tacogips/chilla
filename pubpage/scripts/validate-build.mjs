@@ -14,6 +14,7 @@ const requiredFiles = [
   "sitemap.xml",
   "og.png",
   "favicon.png",
+  "favicon-viewer-v2.png",
   "apple-touch-icon.png",
   "viewer.webp",
   "screenshots/browse-fresh.jpg",
@@ -92,8 +93,8 @@ const headers = await readFile(new URL("_headers", dist), "utf8");
 const assets = await readdir(new URL("assets/", dist));
 
 const productRequirements = [
-  [english, "English", ["Fast file browsing.", "Download for Mac", "Yazi-like", "Fast and responsive", "Built-in Git diffs", "Parent / collapse", "Enter / expand", "Switch List / Tree", "<kbd>Tab</kbd> cycle", "<kbd>4</kbd> SVG image", "brew install --cask chilla", "/screenshots/browse-fresh.jpg", "/screenshots/diff-fresh.jpg", "/screenshots/pair-view.jpg", 'href="/privacy/"']],
-  [japanese, "Japanese", ["ターミナルのように、", "Mac版をダウンロード", "Yaziライク", "キーボード中心", "Git diffを標準搭載", "親へ移動／折りたたむ", "開く／展開する", "リスト／ツリーを切り替え", "<kbd>Tab</kbd> 表示を循環", "<kbd>4</kbd> SVG画像", "brew install --cask chilla", "/screenshots/browse-fresh.jpg", "/screenshots/diff-fresh.jpg", "/screenshots/pair-view.jpg", 'href="/ja/privacy/"']],
+  [english, "English", ["Fast file browsing.", "reference.png", "Active-pane file selection", "keymap.toml", "<kbd>s</kbd>", "Shift + S", "Shift + P", "{ / }", "GitHub pull request, commit, or compare URL", "Download for Mac", "Yazi-like", "Fast and responsive", "Built-in Git diffs", "Parent / collapse", "Enter / expand", "Switch List / Tree", "<kbd>Tab</kbd> cycle", "<kbd>4</kbd> SVG image", "brew install --cask chilla", "/screenshots/browse-fresh.jpg", "/screenshots/diff-fresh.jpg", "/screenshots/pair-view.jpg", 'href="/privacy/"']],
+  [japanese, "Japanese", ["ターミナルのように、", "reference.png", "アクティブペインにファイルを表示", "keymap.toml", "<kbd>s</kbd>", "Shift + S", "Shift + P", "{ / }", "プルリクエスト・コミット・比較URL", "Mac版をダウンロード", "Yaziライク", "キーボード中心", "Git diffを標準搭載", "親へ移動／折りたたむ", "開く／展開する", "リスト／ツリーを切り替え", "<kbd>Tab</kbd> 表示を循環", "<kbd>4</kbd> SVG画像", "brew install --cask chilla", "/screenshots/browse-fresh.jpg", "/screenshots/diff-fresh.jpg", "/screenshots/pair-view.jpg", 'href="/ja/privacy/"']],
 ];
 for (const [source, label, required] of productRequirements) {
   for (const content of required) {
@@ -136,7 +137,7 @@ for (const [label, source, language, canonical, alternate] of localizedPages) {
   if (!source.includes('rel="alternate" hreflang="en"')) failures.push(`${label} is missing the English alternate`);
   if (!source.includes('rel="alternate" hreflang="ja"')) failures.push(`${label} is missing the Japanese alternate`);
   if (!source.includes(alternate)) failures.push(`${label} is missing its language switch`);
-  if (!source.includes('href="/favicon.png"') || !source.includes('href="/apple-touch-icon.png"')) {
+  if (!source.includes('href="/favicon-viewer-v2.png"') || !source.includes('href="/apple-touch-icon.png"')) {
     failures.push(`${label} is missing icon metadata`);
   }
 }

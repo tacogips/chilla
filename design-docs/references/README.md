@@ -77,3 +77,8 @@ When adding new reference materials:
 3. Update this README.md with the reference entry
 
 - [Tauri streaming protocol example](https://github.com/tauri-apps/tauri/blob/dev/examples/streaming/main.rs): asynchronous URI handler and byte-range responses; reference for internal media delivery.
+
+## Website redesign — November 16, 2026
+
+[Runway screenshot-guided full-page concept](website-redesign-2026-11-16/README.md),
+with source capture, generation brief, output and provenance.

@@ -2,11 +2,11 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#faf7ef" /><meta name="description" content="軽快に動く、キーボード中心のmacOS向けファイル＆Gitビューア。Yaziライクな移動、豊富なプレビュー、Git diffを、洗練されたひとつのウィンドウで。" />
-<meta property="og:title" content="chilla — Yaziライクに、軽快に。ファイルを、すっきりと。" /><meta property="og:description" content="軽快に動く、キーボード中心のmacOS向けファイル＆Gitビューア。Yaziライクな移動、豊富なプレビュー、Git diffを、洗練されたひとつのウィンドウで。" /><meta property="og:type" content="website" /><meta property="og:url" content="https://chilla-viewer.com/ja/" /><meta property="og:image" content="https://chilla-viewer.com/og.png" /><meta name="twitter:card" content="summary" />
+<meta name="theme-color" content="#faf7ef" /><meta name="description" content="軽快に動く、キーボード中心のmacOS向けファイル＆Gitビューア。Yaziライクな移動、複数ファイルの比較、豊富なプレビュー、GitHub diffを、洗練されたひとつのウィンドウで。" />
+<meta property="og:title" content="chilla — Yaziライクに、軽快に。ファイルを、すっきりと。" /><meta property="og:description" content="軽快に動く、キーボード中心のmacOS向けファイル＆Gitビューア。Yaziライクな移動、複数ファイルの比較、豊富なプレビュー、GitHub diffを、洗練されたひとつのウィンドウで。" /><meta property="og:type" content="website" /><meta property="og:url" content="https://chilla-viewer.com/ja/" /><meta property="og:image" content="https://chilla-viewer.com/og.png" /><meta name="twitter:card" content="summary" />
 <link rel="canonical" href="https://chilla-viewer.com/ja/" />
 <link rel="alternate" hreflang="en" href="https://chilla-viewer.com/" /><link rel="alternate" hreflang="ja" href="https://chilla-viewer.com/ja/" /><link rel="alternate" hreflang="x-default" href="https://chilla-viewer.com/" />
-<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" /><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-viewer-v2.png" /><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="stylesheet" href="/src/styles.css" /><title>chilla — Yaziライクに、軽快に。ファイルを、すっきりと。</title>
 </head>
 <body>
@@ -28,7 +28,7 @@
 <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Yaziライクなファイル＆Gitビューア · macOS</p>
 <h1 id="hero-title">ターミナルのように、<br /><em>素早くファイルを閲覧。</em></h1><p class="hero-lede">Yaziライクなキーボード操作で、ファイルを次々に移動。Markdown・画像・コードのプレビューからGit diffの確認まで、軽快に動くデスクトップアプリひとつで。マウスに持ち替えず、作業を進められます。</p>
 <div class="hero-actions"><a class="button button-primary" href="https://apps.apple.com/jp/app/chilla-viewer/id6810136995">Mac App Storeで入手<span aria-hidden="true">↗</span></a><a class="button button-primary" href="https://github.com/tacogips/chilla/releases/latest">Mac版をダウンロード<span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#install">Homebrewでインストール</a><a class="button button-secondary" href="https://github.com/tacogips/chilla">GitHubリポジトリ<span aria-hidden="true">↗</span></a></div><p class="small-note">Apple Silicon対応</p>
-</div><aside class="hero-artwork" aria-label="chillaのファイルビューア"><p class="viewer-note">気になるファイル、ちょっと見てみよう。</p><img src="/viewer.webp" width="1440" height="1920" alt="重ねたドキュメントと分割ペインのファイルビューア" fetchpriority="high" /><div class="viewer-keys" aria-hidden="true"><kbd>h</kbd><kbd>j</kbd><kbd>k</kbd><kbd>l</kbd></div></aside></div>
+</div><aside class="hero-artwork" aria-label="chillaのファイルビューア"><img src="/viewer.webp" width="1440" height="1920" alt="重ねたドキュメントと分割ペインのファイルビューア" fetchpriority="high" /><div class="viewer-keys" aria-hidden="true"><kbd>h</kbd><kbd>j</kbd><kbd>k</kbd><kbd>l</kbd></div></aside></div>
 <ul class="feature-strip" aria-label="特徴"><li><span class="feature-index" aria-hidden="true">01</span>Yaziライクな移動</li><li><span class="feature-index" aria-hidden="true">02</span>キーボード中心</li><li><span class="feature-index" aria-hidden="true">03</span>軽快な動作</li><li><span class="feature-index" aria-hidden="true">04</span>Git diffを標準搭載</li></ul>
 </section>
 <section class="install-section" id="install" aria-labelledby="install-title"><div class="section install-layout">
@@ -60,7 +60,7 @@ brew upgrade --cask chilla</code></pre></details>
 </div>
 <section class="section features" id="features" aria-labelledby="features-title">
 <div class="section-intro"><div><p class="eyebrow">手間を減らして、すいすいと。</p><h2 id="features-title">ちょっと見たい。<br />だから、軽やかに。</h2></div><p>ターミナルのファイルブラウザのような操作感に、見たいものが見やすいデスクトップの画面を。chillaはYaziに着想を得たアプリで、Yaziのフォークではありません。</p></div>
-<div class="feature-grid"><article><span class="feature-symbol" aria-hidden="true">h / j / k / l</span><h3>気になる方へ、すいすい。</h3><p>フォルダを移動し、名前で絞り込み、リストとツリーを切り替える。選んだファイルは、その場でプレビューできます。</p></article><article><span class="feature-symbol" aria-hidden="true">.md &nbsp; .png &nbsp; .pdf</span><h3>テキストの、その先も。</h3><p>Markdown、構文ハイライト付きソース、画像、動画、PDF、CSV、EPUB。いろいろなファイルを、ひとつの落ち着く場所で。</p></article><article><span class="feature-symbol" aria-hidden="true">&gt; chilla .</span><h3>身軽に、はじめよう。</h3><p>RustとTauriで作られた、見ることに集中できるアプリ。フォルダをそのまま開けます。ワークスペースの取り込みも、アカウント登録も、大きなIDEも不要です。</p></article></div>
+<div class="feature-grid"><article><span class="feature-symbol" aria-hidden="true">h / j / k / l</span><h3>気になる方へ、すいすい。</h3><p>使い慣れたキーで移動し、リストとツリーを切り替え。ファイル名や内容をフォルダ内で再帰検索できます。keymap.tomlでショートカットも自分の操作に合わせられます。</p></article><article><span class="feature-symbol" aria-hidden="true">.md &nbsp; .png &nbsp; .pdf</span><h3>テキストの、その先も。</h3><p>MarkdownとMermaid図、構文ハイライト付きソース、画像、音声、動画、PDF、EPUBに対応。CSVやJSONなどは生データと整形表示を切り替え、HTMLはサンドボックス内でプレビューできます。</p></article><article><span class="feature-symbol" aria-hidden="true">&gt; chilla .</span><h3>身軽に、はじめよう。</h3><p>RustとTauriで作られた、見ることに集中できるアプリ。取り込みやアカウント登録なしで、フォルダをそのまま開けます。ピンチやCtrl/Cmd＋ホイールでズームし、右・中ボタンのドラッグでプレビューを移動できます。</p></article></div>
 </section>
 <section class="keyboard-section" id="keyboard" aria-labelledby="keyboard-title"><div class="section keyboard-layout">
 <div><p class="eyebrow">手は、ホームポジションのまま。</p><h2 id="keyboard-title">指が覚えている、<br />いつもの道順。</h2><p class="section-lede">Yaziライクな移動で、ファイル探しが自然に。マウスに持ち替えずに移動、絞り込み、Git diffの表示まで。</p><p class="keyboard-foot">矢印キー派も、そのままどうぞ。</p></div>
@@ -71,16 +71,20 @@ brew upgrade --cask chilla</code></pre></details>
 <div class="shortcut"><kbd>Enter</kbd><span>開く／決定する</span></div>
 <div class="shortcut"><kbd>f or /</kbd><span>ファイルを絞り込む</span></div>
 <div class="shortcut"><kbd>t</kbd><span>リスト／ツリーを切り替え</span></div>
+<div class="shortcut"><kbd>s</kbd><span>ファイル名を再帰検索</span></div>
+<div class="shortcut"><kbd>Shift + S</kbd><span>ファイル内容を検索</span></div>
+<div class="shortcut"><kbd>Shift + P</kbd><span>生データ／プレビュー・整形表示</span></div>
 <div class="shortcut"><kbd>g</kbd><span>Git diffを切り替え</span></div>
 <div class="shortcut"><kbd>Shift + L</kbd><span>左ペインを表示／非表示</span></div>
+<div class="shortcut"><kbd>{ / }</kbd><span>ペアビューの左／右を表示・非表示</span></div>
 <div class="shortcut"><kbd>?</kbd><span>ヘルプを表示</span></div></div><p class="small-note">デフォルトのショートカットです。移動キーはファイルブラウザ内で有効です。入力欄では通常どおり文字を入力できます。</p></div>
 </div></section>
 <section class="section diff-section" id="git-diff" aria-labelledby="diff-title">
-<div class="section-intro"><div><p class="eyebrow">Git diffも、おまかせ。</p><h2 id="diff-title">小さな変更も、<br />くっきりと。</h2></div><div><p>ローカルの変更、コミット、範囲指定、GitHubのプルリクエストURLに対応。変更ファイルをたどりながら、何が変わったかを確認できます。ここでも操作はキーボード中心。</p><ul class="mode-pills"><li>左右比較</li><li>スタック表示</li><li>ファイル全体</li></ul></div></div>
+<div class="section-intro"><div><p class="eyebrow">Git diffも、おまかせ。</p><h2 id="diff-title">小さな変更も、<br />くっきりと。</h2></div><div><p>ローカルの変更、コミット、範囲指定に加え、GitHubのプルリクエスト・コミット・比較URLに対応。変更ファイルをツリーでたどり、表示モードを切り替え、rで差分を再読み込み。ここでも操作はキーボード中心です。</p><ul class="mode-pills"><li>左右比較</li><li>スタック表示</li><li>ファイル全体</li></ul></div></div>
 <figure class="app-shot diff-shot"><picture><source type="image/webp" srcset="/screenshots/diff-fresh.webp" /><img src="/screenshots/diff-fresh.jpg" width="1277" height="768" loading="lazy" alt="変更ファイルの一覧と赤と緑の差分を左右に表示したchillaのGit diff画面" /></picture><figcaption>撮り直した実際のアプリ画面 · リポジトリの変更を左右に並べて比較。</figcaption></figure>
 <p class="diff-shortcuts">diffモードでは： <kbd>Tab</kbd> 表示を循環 <kbd>1</kbd> 左右比較 <kbd>2</kbd> スタック <kbd>3</kbd> ファイル全体 <kbd>4</kbd> SVG画像</p></section>
 <section class="section diff-section" id="pair-view" aria-labelledby="pair-title">
-<div class="section-intro"><div><p class="eyebrow">BEFORE / AFTER</p><h2 id="pair-title">2つのファイルを、<br />左右に並べて。</h2></div><div><p>ファイルを2つ渡すと、chillaは左右に並べて開きます。画像のbefore/after確認にぴったりです。各ペインは同じリッチなプレビューを使い、左上の目のアイコンでペインを隠すと、もう一方がウィンドウ全体に広がります。</p><ul class="mode-pills"><li>chilla before.png after.png</li><li>どちらのペインも隠せる</li><li>画像・Markdown・PDFなど</li></ul></div></div>
+<div class="section-intro"><div><p class="eyebrow">BEFORE / AFTER</p><h2 id="pair-title">複数のファイルを、<br />左右で見比べる。</h2></div><div><p>コマンドラインで2つ以上のファイルを渡すと、2つのペインで比較できます。Shift + Lでファイル一覧を開き、ペインをクリックしてアクティブにしてからファイルを選ぶと、そのペインに表示。L / Rの印で表示先もわかります。目のアイコンや{ / }キーで片方を隠し、もう一方を広く使えます。</p><ul class="mode-pills"><li>chilla before.png after.png reference.png</li><li>アクティブペインにファイルを表示</li><li>画像・Markdown・PDFなど</li></ul><p class="small-note">複数ファイルの選択と{ / }キーは現在の開発版の機能です。公開済みの0.4.0では、下の画面のように2ファイルを比較できます。コマンド例はHomebrew版向けです。Finderから開いたファイルは一覧表示になります。</p></div></div>
 <figure class="app-shot diff-shot"><picture><source type="image/webp" srcset="/screenshots/pair-view.webp" /><img src="/screenshots/pair-view.jpg" width="1280" height="800" loading="lazy" alt="左に旧ネコのイラスト、右に新しいドキュメントビューアのイラストを並べたchillaのペアビュー" /></picture><figcaption>撮り直した実際のアプリ画面 · ペアビューでbefore/afterを左右に比較。</figcaption></figure>
 </section>
 </main>
